@@ -1,1 +1,12 @@
-![Dashboard Screenshot](dashboard_screenshot.png.png)
+#  CodeAlpha Cybersecurity Internship
+
+Welcome to my cybersecurity portfolio. Below are the projects I completed during my internship.
+
+# Project 1: Network Traffic Analyzer
+A Python-based live network sniffer that captures live traffic, applies custom detection rules, and displays the data on an interactive Streamlit dashboard.
+* [View Project 1 Code](./Project_1_Network_Analyzer)
+* ![Dashboard Screenshot](./Project_1_Network_Analyzer/dashboard_screenshot.png.png)
+
+#Project 2: Phishing Awareness Training
+An interactive Streamlit web application designed to train users on how to spot social engineering and phishing attacks. Features scenario-based learning and a live score tracker.
+* [View Project 2 Code](./Project_2_Phishing_Training)
