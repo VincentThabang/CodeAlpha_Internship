@@ -1,1 +1,1 @@
-![Dashboard Screenshot](Screenshot (120).png)
+![Dashboard Screenshot](dashboard_screenshot.png)
