@@ -18,3 +18,4 @@ Conducted a security audit of a Python-based login system. Identified critical v
 Built a Python-based NIDS that monitors live traffic, detects ICMP floods and suspicious port activity, logs alerts, and visualizes them on a Streamlit dashboard.
 * [View Project 4 Code](./Project_4_NIDS)
 * ![NIDS Screenshot](./Project_4_NIDS/nids_screenshot.png.png)
+*[NIDS Screenshot](./Project_4_NIDS/nids_screenshot.png)
