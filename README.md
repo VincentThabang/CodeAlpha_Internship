@@ -10,3 +10,6 @@ A Python-based live network sniffer that captures live traffic, applies custom d
 #Project 2: Phishing Awareness Training
 An interactive Streamlit web application designed to train users on how to spot social engineering and phishing attacks. Features scenario-based learning and a live score tracker.
 * [View Project 2 Code](./Project_2_Phishing_Training)
+#Project 3: Secure Coding Review
+Conducted a security audit of a Python-based login system. Identified critical vulnerabilities (SQL Injection, Plaintext Passwords, Hardcoded Secrets) and implemented remediation techniques.
+* [View Project 3 Code & Report](./Project_3_Secure_Coding)
